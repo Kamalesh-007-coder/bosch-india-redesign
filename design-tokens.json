@@ -1,0 +1,53 @@
+{
+  "global": {
+    "color": {
+      "accent": { "value": "#E2001A", "type": "color" },
+      "accent-hover": { "value": "#C40010", "type": "color" },
+      "bg": { "value": "#FCF6F1", "type": "color" },
+      "bg-warm": { "value": "#F3E4DA", "type": "color" },
+      "ink": { "value": "#1F1210", "type": "color" },
+      "ink-soft": { "value": "#6B544E", "type": "color" },
+      "line": { "value": "#E7D5C8", "type": "color" },
+      "dark": { "value": "#1A0E0D", "type": "color" },
+      "dark-2": { "value": "#2A1512", "type": "color" },
+      "oxblood": { "value": "#4A1214", "type": "color" },
+      "oxblood-2": { "value": "#6B1A1F", "type": "color" },
+      "terracotta": { "value": "#D4854A", "type": "color" },
+      "clay": { "value": "#C4603C", "type": "color" },
+      "on-dark": { "value": "#FFFFFF", "type": "color" },
+      "on-dark-soft": { "value": "#D8C3BE", "type": "color" },
+      "on-dark-warm": { "value": "#E9B48F", "type": "color" }
+    },
+    "fontFamilies": {
+      "main": { "value": "Inter", "type": "fontFamilies" }
+    },
+    "fontSizes": {
+      "display": { "value": "88", "type": "fontSizes" },
+      "heading": { "value": "36", "type": "fontSizes" },
+      "stat": { "value": "56", "type": "fontSizes" },
+      "body": { "value": "17", "type": "fontSizes" },
+      "small": { "value": "13", "type": "fontSizes" }
+    },
+    "lineHeights": {
+      "tight": { "value": "95%", "type": "lineHeights" },
+      "heading": { "value": "110%", "type": "lineHeights" },
+      "body": { "value": "150%", "type": "lineHeights" }
+    },
+    "letterSpacing": {
+      "tight": { "value": "-3%", "type": "letterSpacing" },
+      "snug": { "value": "-2%", "type": "letterSpacing" },
+      "label": { "value": "6%", "type": "letterSpacing" }
+    },
+    "spacing": {
+      "1": { "value": "4", "type": "spacing" },
+      "2": { "value": "8", "type": "spacing" },
+      "3": { "value": "16", "type": "spacing" },
+      "4": { "value": "24", "type": "spacing" },
+      "5": { "value": "48", "type": "spacing" },
+      "6": { "value": "96", "type": "spacing" }
+    },
+    "borderRadius": {
+      "card": { "value": "16", "type": "borderRadius" }
+    }
+  }
+}
