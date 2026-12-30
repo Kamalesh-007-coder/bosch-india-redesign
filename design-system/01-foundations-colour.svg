@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1428" viewBox="0 0 1440 1428">
+<title>Design system 01 — Foundations: colour</title>
+<rect width="1440" height="1428" fill="#FCF6F1"/>
+<rect x="0" y="0" width="1440" height="168" rx="0" fill="#1A0E0D"/>
+<rect x="72" y="44" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="49" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA — REDESIGN CONCEPT</text>
+<text x="72" y="104" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.32">Foundations — colour</text>
+<text x="72" y="136" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#D8C3BE" text-anchor="start">One accent (Bosch red). Warm neutrals toward red and black.</text>
+<text x="1368" y="104" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E9B48F" text-anchor="end" letter-spacing="0.78">01 / 05</text>
+<rect x="72" y="241" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="246" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">COLOUR TOKENS</text>
+<text x="72" y="284" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">One accent, warm neutrals.</text>
+<rect x="72.0" y="330" width="306.0" height="104" rx="16" fill="#E2001A"/>
+<text x="72.0" y="464" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--accent</text>
+<text x="378.0" y="464" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#E2001A</text>
+<text x="72.0" y="488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Main call to action, key links, focus ring</text>
+<rect x="402.0" y="330" width="306.0" height="104" rx="16" fill="#C40010"/>
+<text x="402.0" y="464" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--accent-hover</text>
+<text x="708.0" y="464" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#C40010</text>
+<text x="402.0" y="488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Button hover</text>
+<rect x="732.0" y="330" width="306.0" height="104" rx="16" fill="#FCF6F1" stroke="#E7D5C8" stroke-width="1"/>
+<text x="732.0" y="464" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--bg</text>
+<text x="1038.0" y="464" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#FCF6F1</text>
+<text x="732.0" y="488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Page background (cream)</text>
+<rect x="1062.0" y="330" width="306.0" height="104" rx="16" fill="#F3E4DA"/>
+<text x="1062.0" y="464" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--bg-warm</text>
+<text x="1368.0" y="464" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#F3E4DA</text>
+<text x="1062.0" y="488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Warm section background</text>
+<rect x="72.0" y="526" width="306.0" height="104" rx="16" fill="#1F1210"/>
+<text x="72.0" y="660" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--ink</text>
+<text x="378.0" y="660" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#1F1210</text>
+<text x="72.0" y="684" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Main text</text>
+<rect x="402.0" y="526" width="306.0" height="104" rx="16" fill="#6B544E"/>
+<text x="402.0" y="660" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--ink-soft</text>
+<text x="708.0" y="660" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#6B544E</text>
+<text x="402.0" y="684" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Secondary text (4.5:1 contrast)</text>
+<rect x="732.0" y="526" width="306.0" height="104" rx="16" fill="#E7D5C8"/>
+<text x="732.0" y="660" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--line</text>
+<text x="1038.0" y="660" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#E7D5C8</text>
+<text x="732.0" y="684" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Lines and borders</text>
+<rect x="1062.0" y="526" width="306.0" height="104" rx="16" fill="#1A0E0D"/>
+<text x="1062.0" y="660" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--dark</text>
+<text x="1368.0" y="660" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#1A0E0D</text>
+<text x="1062.0" y="684" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Hero, news band, footer</text>
+<rect x="72.0" y="722" width="306.0" height="104" rx="16" fill="#2A1512"/>
+<text x="72.0" y="856" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--dark-2</text>
+<text x="378.0" y="856" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#2A1512</text>
+<text x="72.0" y="880" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Dark gradient</text>
+<rect x="402.0" y="722" width="306.0" height="104" rx="16" fill="#4A1214"/>
+<text x="402.0" y="856" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--oxblood</text>
+<text x="708.0" y="856" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#4A1214</text>
+<text x="402.0" y="880" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Ticker stripe</text>
+<rect x="732.0" y="722" width="306.0" height="104" rx="16" fill="#6B1A1F"/>
+<text x="732.0" y="856" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--oxblood-2</text>
+<text x="1038.0" y="856" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#6B1A1F</text>
+<text x="732.0" y="880" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Oxblood badge</text>
+<rect x="1062.0" y="722" width="306.0" height="104" rx="16" fill="#D4854A"/>
+<text x="1062.0" y="856" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--terracotta</text>
+<text x="1368.0" y="856" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#D4854A</text>
+<text x="1062.0" y="880" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Warm tag, hero glow, hover on dark</text>
+<rect x="72.0" y="918" width="306.0" height="104" rx="16" fill="#C4603C"/>
+<text x="72.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--clay</text>
+<text x="378.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#C4603C</text>
+<text x="72.0" y="1076" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Hero background path</text>
+<rect x="402.0" y="918" width="306.0" height="104" rx="16" fill="#FFFFFF" stroke="#E7D5C8" stroke-width="1"/>
+<text x="402.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--on-dark</text>
+<text x="708.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#FFFFFF</text>
+<text x="402.0" y="1076" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Text on dark</text>
+<rect x="732.0" y="918" width="306.0" height="104" rx="16" fill="#D8C3BE"/>
+<text x="732.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--on-dark-soft</text>
+<text x="1038.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#D8C3BE</text>
+<text x="732.0" y="1076" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Secondary text on dark</text>
+<rect x="1062.0" y="918" width="306.0" height="104" rx="16" fill="#E9B48F"/>
+<text x="1062.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">--on-dark-warm</text>
+<text x="1368.0" y="1052" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="end">#E9B48F</text>
+<text x="1062.0" y="1076" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Warm text on dark (ticker)</text>
+<line x1="72" y1="1124" x2="1368" y2="1124" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1160" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Rules</text>
+<rect x="72" y="1184" width="4" height="4" rx="2" fill="#E2001A"/>
+<text x="90" y="1190" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Use one accent colour (Bosch red #E2001A). Do not add a second accent.</text>
+<rect x="72" y="1212" width="4" height="4" rx="2" fill="#E2001A"/>
+<text x="90" y="1218" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Use tokens, not raw values. All tokens are in :root in styles.css.</text>
+<rect x="72" y="1240" width="4" height="4" rx="2" fill="#E2001A"/>
+<text x="90" y="1246" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Keep text contrast at 4.5:1 or more. --ink-soft is checked for secondary text.</text>
+<rect x="72" y="1268" width="4" height="4" rx="2" fill="#E2001A"/>
+<text x="90" y="1274" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">The hero background moves from --dark through oxblood, terracotta and clay to --bg as you scroll.</text>
+<line x1="72" y1="1332" x2="1368" y2="1332" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1360" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">All values live in :root in styles.css. Change a token there and the whole site updates.</text>
+</svg>

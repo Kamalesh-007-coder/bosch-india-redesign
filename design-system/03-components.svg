@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2228" viewBox="0 0 1440 2228">
+<title>Design system 03 — Components</title>
+<rect width="1440" height="2228" fill="#FCF6F1"/>
+<rect x="0" y="0" width="1440" height="168" rx="0" fill="#1A0E0D"/>
+<rect x="72" y="44" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="49" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA — REDESIGN CONCEPT</text>
+<text x="72" y="104" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.32">Components</text>
+<text x="72" y="136" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#D8C3BE" text-anchor="start">Repeated parts built from the tokens. Classes match styles.css.</text>
+<text x="1368" y="104" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E9B48F" text-anchor="end" letter-spacing="0.78">03 / 05</text>
+<rect x="72" y="231" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="236" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">BUTTON</text>
+<text x="72" y="274" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Primary call to action.</text>
+<rect x="72" y="320" width="330" height="56" rx="2" fill="#E2001A"/>
+<text x="96" y="354" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="start">Explore products and services</text>
+<path d="M389.01 349 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="426" y="320" width="210" height="56" rx="2" fill="#C40010"/>
+<text x="450" y="354" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="start">Hover state</text>
+<path d="M568.59 349 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="660" y="320" width="270" height="56" rx="2" fill="#1F1210"/>
+<text x="684" y="354" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="start">Could not open. Try again</text>
+<rect x="954" y="320" width="330" height="56" rx="2" fill="#F3E4DA" stroke="#E7D5C8" stroke-width="1"/>
+<text x="978" y="354" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Loading: spinner + “Opening”</text>
+<text x="72" y="412" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">.btn — padding 16 px 24 px, radius 2 px, gap 8 px, weight 600, 17 px. Hover: --accent-hover. Press: scale 0.97. Arrow moves 2 px. States: loading, success, error.</text>
+<text x="72" y="434.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Focus ring: 2 px solid --accent, offset 3 px.</text>
+<rect x="72" y="488.0" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="493.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">TEXT LINK AND BADGES</text>
+<text x="72" y="531.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Links and small tags.</text>
+<text x="72" y="577.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Discover mobility</text>
+<path d="M237.17000000000002 572.0 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#1F1210" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="72" y1="589.0" x2="272" y2="589.0" stroke="#E7D5C8" stroke-width="1"/>
+<text x="312" y="577.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#E2001A" text-anchor="start">Read the release</text>
+<path d="M468.15999999999997 572.0 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#E2001A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="623.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">.text-link — underline 1 px --line, padding-bottom 4 px. Hover / focus: --accent. Arrow moves 2 px on hover.</text>
+<rect x="72" y="669.5" width="161.38" height="28" rx="999" fill="transparent" stroke="#E7D5C8" stroke-width="1"/>
+<text x="86" y="688.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="0.78">OUR RESPONSIBILITY</text>
+<text x="245.38" y="688.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">.badge (default)</text>
+<rect x="72" y="715.5" width="1296" height="84" rx="16" fill="#1A0E0D"/>
+<rect x="96" y="731.5" width="72.46" height="28" rx="999" fill="#E2001A" stroke="#E2001A" stroke-width="1"/>
+<text x="110" y="750.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.78">LATEST</text>
+<text x="96" y="783.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">.badge-accent</text>
+<rect x="190.45999999999998" y="731.5" width="153.96999999999997" height="28" rx="999" fill="#D4854A" stroke="#D4854A" stroke-width="1"/>
+<text x="204.45999999999998" y="750.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="0.78">FINANCIAL RESULTS</text>
+<text x="190.45999999999998" y="783.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">.badge-warm</text>
+<rect x="366.42999999999995" y="731.5" width="109.50999999999999" height="28" rx="999" fill="#6B1A1F" stroke="#6B1A1F" stroke-width="1"/>
+<text x="380.42999999999995" y="750.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.78">BOSCH INDIA</text>
+<text x="366.42999999999995" y="783.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">.badge-oxblood</text>
+<rect x="497.93999999999994" y="731.5" width="183.60999999999999" height="28" rx="999" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+<text x="511.93999999999994" y="750.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">QUARTER 02 FY 2026–27</text>
+<text x="497.93999999999994" y="783.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">.badge-ghost</text>
+<text x="72" y="829.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">.badge — 13 px, weight 600, uppercase, tracking 0.06em, padding 4 px 8 px, radius 999 px, border 1 px --line. Gap 8 px inside .badge-row.</text>
+<rect x="72" y="883.0" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="888.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">CARD</text>
+<text x="72" y="926.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Products and services.</text>
+<rect x="72.0" y="968.0" width="416.0" height="190" rx="16" fill="#F3E4DA"/>
+<rect x="88.0" y="984.0" width="46" height="28" rx="999" fill="#D4854A"/>
+<text x="100.0" y="1004.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="0.78">01</text>
+<text x="88.0" y="1128.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78" opacity="0.55">IMAGE 16 / 10 HERE</text>
+<text x="72.0" y="1196.0" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.6">Mobility</text>
+<text x="72.0" y="1230.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">Parts, services and solutions for cars and</text>
+<text x="72.0" y="1255.5" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">commercial vehicles.</text>
+<text x="72.0" y="1295.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Discover mobility</text>
+<path d="M248.73 1290.0 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#1F1210" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512.0" y="968.0" width="416.0" height="190" rx="16" fill="#F3E4DA"/>
+<rect x="528.0" y="984.0" width="46" height="28" rx="999" fill="#D4854A"/>
+<text x="540.0" y="1004.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="0.78">02</text>
+<text x="528.0" y="1128.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78" opacity="0.55">IMAGE 16 / 10 HERE</text>
+<text x="512.0" y="1196.0" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.6">At home</text>
+<text x="512.0" y="1230.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">Home appliances and tools that make daily life</text>
+<text x="512.0" y="1255.5" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">simpler.</text>
+<text x="512.0" y="1295.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Discover home</text>
+<path d="M649.97 1290.0 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#1F1210" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="952.0" y="968.0" width="416.0" height="190" rx="16" fill="#F3E4DA"/>
+<rect x="968.0" y="984.0" width="46" height="28" rx="999" fill="#D4854A"/>
+<text x="980.0" y="1004.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="0.78">03</text>
+<text x="968.0" y="1128.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78" opacity="0.55">IMAGE 16 / 10 HERE</text>
+<text x="952.0" y="1196.0" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.6">Industry and trades</text>
+<text x="952.0" y="1230.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">Power tools, drive and control technology for</text>
+<text x="952.0" y="1255.5" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">industry and trades.</text>
+<text x="952.0" y="1295.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Discover industry</text>
+<path d="M1128.73 1290.0 h9.0 m-3.4 -3.4 l3.4 3.4 l-3.4 3.4" fill="none" stroke="#1F1210" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="1327.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Card: .card + .card-link (grid span 4, 3 cards on desktop, stack on phone). Media: .card-media, radius 16 px, 16/10 image, zoom 1.05 on hover, 600 ms. Index badge</text>
+<text x="72" y="1349.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">top-left 16 px. Title: --fs-heading. Hover title: --accent.</text>
+<rect x="72" y="1403.0" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="1408.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">DARK BAND PARTS</text>
+<text x="72" y="1446.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Ticker, at a glance, milestone and footer.</text>
+<rect x="72" y="1488.0" width="1296" height="48" rx="0" fill="#4A1214"/>
+<text x="96" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">INVENTED FOR LIFE</text>
+<circle cx="248.96999999999997" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="285.96999999999997" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA</text>
+<circle cx="416.71" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="453.71" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">SINCE 1922</text>
+<circle cx="554.81" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="591.81" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">MOBILITY</text>
+<circle cx="678.0899999999999" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="715.0899999999999" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">AT HOME</text>
+<circle cx="793.9599999999999" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="830.9599999999999" y="1518.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9B48F" text-anchor="start" letter-spacing="0.78">INDUSTRY AND TRADES</text>
+<circle cx="998.7499999999999" cy="1513.0" r="3" fill="#D4854A"/>
+<text x="72" y="1560.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">.ticker — --oxblood background, --on-dark-warm text, 6 px terracotta dots, 13 px uppercase. Scrolls 30 s linear infinite; static with reduced motion.</text>
+<rect x="72" y="1596.0" width="1296" height="150" rx="16" fill="#1A0E0D"/>
+<text x="96" y="1634.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA AT A GLANCE</text>
+<text x="96" y="1688.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.72">1922</text>
+<text x="96" y="1718.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">Started in India</text>
+<text x="406" y="1688.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.72">₹20,035 cr</text>
+<text x="406" y="1718.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">Revenue, FY 2025–26</text>
+<text x="716" y="1688.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.72">37,131</text>
+<text x="716" y="1718.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">Associates, March 2026</text>
+<text x="1026" y="1688.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.72">7</text>
+<text x="1026" y="1718.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">Development and application centers</text>
+<text x="72" y="1770.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">.hero-glance / .glance-stat — section that rises in as the hero turns cream. Numbers: --fs-stat, weight 600. Captions: 13 px. Note: audited results FY 2025–26; associate count excludes BSH Home Appliances.</text>
+<line x1="72" y1="1812.0" x2="1368" y2="1812.0" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1856.0" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#E2001A" text-anchor="start" letter-spacing="-0.72">1922</text>
+<text x="262" y="1852.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Bosch comes to India</text>
+<text x="632" y="1852.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#6B544E" text-anchor="start">Bosch signs an agreement with Illies &amp; Co. to sell its products in India.</text>
+<line x1="72" y1="1882.0" x2="1368" y2="1882.0" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1914.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">.milestone — year (--fs-heading, --accent) · title (17 px, 600) · text (--ink-soft). Border --line top and bottom, padding 24 px 0, 3 columns 2 / 4 / 6 with 24 px gap.</text>
+<rect x="72" y="1952.0" width="1296" height="110" rx="0" fill="#1A0E0D"/>
+<text x="96" y="1996.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="start">Bosch Limited, India</text>
+<text x="96" y="2022.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#D8C3BE" text-anchor="start">Invented for life.</text>
+<text x="1344" y="1996.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="end">Annual Report 2025–26   ·   Our company   ·   Contact   ·   Our store</text>
+<text x="72" y="2090.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">.site-footer — --dark background, --on-dark text, padding 96 px top / 48 px bottom. Legal line: 13 px --on-dark-soft.</text>
+<line x1="72" y1="2132.0" x2="1368" y2="2132.0" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="2160.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">All values live in :root in styles.css. Change a token there and the whole site updates.</text>
+</svg>

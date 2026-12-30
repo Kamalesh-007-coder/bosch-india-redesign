@@ -124,6 +124,9 @@ Use only these steps: `4`, `8`, `16`, `24`, `48`, `96` px (`--sp-1` … `--sp-6`
 | `hero3d.js` | Three.js card fan in the hero (loads late, pauses off screen) |
 | `design-tokens.json` | Same tokens as a JSON file for Figma Tokens Studio |
 | `DESIGN-SYSTEM.md` | This document |
+| `design-system/` | Five SVG boards for Figma (colours, type, components, page map, pitch) |
+| `design-system.html` | One page that shows all five boards (use it with html.to.design) |
+| `tools/build_ds_svg.py` | Script that builds the SVG boards |
 
 ---
 

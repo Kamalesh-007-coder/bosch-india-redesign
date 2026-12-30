@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1945" viewBox="0 0 1440 1945">
+<title>Design system 04 — Rules, files and page map</title>
+<rect width="1440" height="1945" fill="#FCF6F1"/>
+<rect x="0" y="0" width="1440" height="168" rx="0" fill="#1A0E0D"/>
+<rect x="72" y="44" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="49" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA — REDESIGN CONCEPT</text>
+<text x="72" y="104" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.32">Rules, files and page map</text>
+<text x="72" y="136" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#D8C3BE" text-anchor="start">What the rules are, where each part lives, and what the website contains.</text>
+<text x="1368" y="104" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E9B48F" text-anchor="end" letter-spacing="0.78">04 / 05</text>
+<rect x="72" y="231" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="236" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">RULES</text>
+<text x="72" y="274" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Seven rules for every page.</text>
+<text x="72" y="314" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">01</text>
+<text x="116" y="314" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Use tokens, not raw values.</text>
+<text x="72" y="346" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">02</text>
+<text x="116" y="346" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Use one accent colour. Do not add a second accent.</text>
+<text x="72" y="378" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">03</text>
+<text x="116" y="378" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Keep text contrast at 4.5:1 or more.</text>
+<text x="72" y="410" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">04</text>
+<text x="116" y="410" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Show a visible focus ring on every link and button.</text>
+<text x="72" y="442" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">05</text>
+<text x="116" y="442" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">Every image has alt text. Decorative images are hidden from screen readers.</text>
+<text x="72" y="474" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">06</text>
+<text x="116" y="474" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">All motion has a static version for users who ask for reduced motion.</text>
+<text x="72" y="506" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2001A" text-anchor="start">07</text>
+<text x="116" y="506" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1F1210" text-anchor="start">On phones, content stacks in one column.</text>
+<rect x="72" y="565" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="570" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">FILES</text>
+<text x="72" y="608" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Six files in the repo.</text>
+<text x="72" y="646" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">FILE</text>
+<text x="272" y="646" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">ROLE</text>
+<line x1="72" y1="662" x2="632" y2="662" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="694" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">styles.css</text>
+<text x="272" y="694" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Tokens and all component styles</text>
+<text x="72" y="728" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">index.html</text>
+<text x="272" y="728" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">One-page markup</text>
+<text x="72" y="762" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">app.js</text>
+<text x="272" y="762" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Scroll story, reveal, CTA states, grid</text>
+<text x="272" y="783.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">overlay</text>
+<text x="72" y="813.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">hero3d.js</text>
+<text x="272" y="813.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Three.js card fan in the hero (loads late,</text>
+<text x="272" y="835.25" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">pauses off screen)</text>
+<text x="72" y="865.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">design-tokens.json</text>
+<text x="272" y="865.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Same tokens as JSON for Figma Tokens Studio</text>
+<text x="72" y="899.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">DESIGN-SYSTEM.md</text>
+<text x="272" y="899.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">This document, text version</text>
+<text x="72" y="951.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Tech: plain HTML, CSS and JavaScript. No build step, no framework, no server.</text>
+<text x="72" y="977.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Font: Inter (variable, local woff2). 3D: three.module.min.js (local). Both in assets/.</text>
+<text x="72" y="1031.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">How to add a page or component</text>
+<text x="72" y="1061.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">1.</text>
+<text x="96" y="1061.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Pick tokens from this document. Do not make new values.</text>
+<text x="72" y="1087.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">2.</text>
+<text x="96" y="1087.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Reuse the grid classes and spacing steps.</text>
+<text x="72" y="1113.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">3.</text>
+<text x="96" y="1113.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Build from an existing component before making a new one.</text>
+<text x="72" y="1139.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">4.</text>
+<text x="96" y="1139.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Check desktop (1440 px) and phone (390 px).</text>
+<text x="72" y="1165.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">5.</text>
+<text x="96" y="1165.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Check keyboard focus and reduced motion.</text>
+<text x="72" y="1191.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#6B544E" text-anchor="start">6.</text>
+<text x="96" y="1191.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1210" text-anchor="start">Add the new part to this document.</text>
+<rect x="712" y="565" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="736" y="570" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">PAGE MAP</text>
+<text x="712" y="608" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">The one-page website.</text>
+<rect x="712" y="635" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="644" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Header (dark, on hero)</text>
+<text x="730" y="668" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Bosch logo, 5 links: Products and services, News, Careers, History, Contact. 13 px</text>
+<text x="730" y="687.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">uppercase, gap 24 px.</text>
+<rect x="712" y="712.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="721.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Hero (sticky, 150vh stage)</text>
+<text x="730" y="745.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Label “Bosch in India”, display “Invented for life.”, lede, red CTA button, Scroll cue.</text>
+<text x="730" y="764.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Background goes dark to cream as you scroll. 3D glass card fan (5 images) plus still</text>
+<text x="730" y="784.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">fallback.</text>
+<rect x="712" y="808.5" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="817.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">At a glance (in hero)</text>
+<text x="730" y="841.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">4 real numbers: 1922; ₹20,035 cr revenue FY 2025–26; 37,131 associates (March 2026); 7</text>
+<text x="730" y="861.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">development and application centers. Plus “What’s new” row with 3 press releases (7680,</text>
+<text x="730" y="880.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">7616, 7809).</text>
+<rect x="712" y="905.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="914.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">What we make (cream)</text>
+<text x="730" y="938.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">3 cards: Mobility, At home, Industry and trades. Each links to the official Bosch India</text>
+<text x="730" y="957.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">page.</text>
+<rect x="712" y="982.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="991.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Ticker (oxblood)</text>
+<text x="730" y="1015.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">6 phrases: Invented for life · Bosch in India · Since 1922 · Mobility · At home · Industry</text>
+<text x="730" y="1034.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">and trades.</text>
+<rect x="712" y="1059.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="1068.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">News (pinned dark band)</text>
+<text x="730" y="1092.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">3 panels: Q2 FY 2026–27 results (press 8256); Q1 FY 2026–27 profit before tax 16.1% (8129);</text>
+<text x="730" y="1111.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">MLFF tolling (7936).</text>
+<rect x="712" y="1136.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="1145.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">History (cream)</text>
+<text x="730" y="1169.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Milestones: 1922, 1951, 1954, 2008, 2014, 2026. Two links: Bosch India history page, 2026</text>
+<text x="730" y="1188.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">joint venture release (7616).</text>
+<rect x="712" y="1213.0" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="1222.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Careers (warm)</text>
+<text x="730" y="1246.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Heading, text, 2 links (Careers, Our responsibility), 1 image, badges.</text>
+<rect x="712" y="1270.5" width="6" height="6" rx="3" fill="#E2001A"/>
+<text x="730" y="1279.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Footer (dark)</text>
+<text x="730" y="1303.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">Bosch Limited, India; links: Annual Report 2025–26, Our company, Contact, Our store; concept</text>
+<text x="730" y="1323.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">note.</text>
+<line x1="72" y1="1402.5" x2="1368" y2="1402.5" stroke="#E7D5C8" stroke-width="1"/>
+<rect x="72" y="1439.5" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="1444.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">CONTENT FACTS</text>
+<text x="72" y="1482.5" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Numbers and news come from public Bosch sources.</text>
+<text x="72" y="1524.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">At a glance</text>
+<text x="272" y="1524.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">1922 — Bosch starts to sell its products in India. ₹20,035 cr — revenue from operations, FY 2025–26, Bosch Limited. 37,131 — associates</text>
+<text x="272" y="1547.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">across Bosch India, March 2026 (excludes BSH Home Appliances). 7 — development and application centers in India. Note: audited results</text>
+<text x="272" y="1569.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">for FY 2025–26.</text>
+<text x="72" y="1608.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">What’s new</text>
+<text x="272" y="1608.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Press 7680 — Bosch Limited to acquire Bosch Chassis Systems India (Corporate news). Press 7616 — Bosch and Tata AutoComp e-mobility joint</text>
+<text x="272" y="1630.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">venture (E-mobility). Press 7809 — Bosch, Brakes India and Wheels India joint venture (Commercial vehicles).</text>
+<text x="72" y="1669.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">News panels</text>
+<text x="272" y="1669.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Press 8256 — Quarter 02 FY 2026–27 financial results. Press 8129 — Profit before tax at 16.1% of total revenue from operations, Q1 FY</text>
+<text x="272" y="1691.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">2026–27. Press 7936 — MLFF tolling with IDFC FIRST Bank, digital public infrastructure.</text>
+<text x="72" y="1730.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">History</text>
+<text x="272" y="1730.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">1922 Illies &amp; Co. agreement · 1951 first licence with Mico · 1954 first stake (~9%) in Mico · 2008 company becomes Bosch Limited · 2014</text>
+<text x="272" y="1752.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Research &amp; Technology Center in Bengaluru · 2026 Tata AutoComp joint venture for eAxles and electric motors.</text>
+<text x="72" y="1791.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1F1210" text-anchor="start">Brand note</text>
+<text x="272" y="1791.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Bosch owns the name and logo. This is a concept, not an official page. Do not use in production without Bosch approval.</text>
+<line x1="72" y1="1849.5" x2="1368" y2="1849.5" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1877.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">All values live in :root in styles.css. Change a token there and the whole site updates.</text>
+</svg>

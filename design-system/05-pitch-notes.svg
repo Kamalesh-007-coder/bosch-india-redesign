@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1252" viewBox="0 0 1440 1252">
+<title>Design system 05 — Pitch notes</title>
+<rect width="1440" height="1252" fill="#FCF6F1"/>
+<rect x="0" y="0" width="1440" height="168" rx="0" fill="#1A0E0D"/>
+<rect x="72" y="44" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="49" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#D8C3BE" text-anchor="start" letter-spacing="0.78">BOSCH IN INDIA — REDESIGN CONCEPT</text>
+<text x="72" y="104" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.32">Pitch notes for the company</text>
+<text x="72" y="136" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#D8C3BE" text-anchor="start">Short pitch, common questions and next steps.</text>
+<text x="1368" y="104" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E9B48F" text-anchor="end" letter-spacing="0.78">05 / 05</text>
+<rect x="72" y="241" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="246" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">SHORT PITCH (ABOUT 60 SECONDS)</text>
+<text x="72" y="284" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">One design system for the home page.</text>
+<rect x="72" y="302" width="996" height="260" rx="16" fill="#F3E4DA"/>
+<rect x="72" y="302" width="4" height="260" rx="2" fill="#E2001A"/>
+<text x="112" y="336" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">We built one design system for the Bosch in India home page. It stores every</text>
+<text x="112" y="370.1" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">colour, type size, spacing step, grid rule and motion timing in one file.</text>
+<text x="112" y="404.20000000000005" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">Every new page reuses the same parts, so the brand stays consistent and pages</text>
+<text x="112" y="438.30000000000007" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">ship faster. It also meets accessibility rules by default: contrast, keyboard</text>
+<text x="112" y="472.4000000000001" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">focus and reduced motion. It is plain HTML and CSS. It needs no server and no</text>
+<text x="112" y="506.5000000000001" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F1210" text-anchor="start">licence. Today it runs on free static hosting.</text>
+<rect x="72" y="629" width="16" height="2" rx="0" fill="#E2001A"/>
+<text x="96" y="634" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B544E" text-anchor="start" letter-spacing="0.78">COMMON QUESTIONS</text>
+<text x="72" y="672" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="600" fill="#1F1210" text-anchor="start" letter-spacing="-0.72">Answers for the team.</text>
+<rect x="72.0" y="718" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="96.0" y="756" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Do we need a server?</text>
+<text x="96.0" y="784" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">No. The design system is a set of files. The website only needs a static</text>
+<text x="96.0" y="805.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">host (any web server that sends files).</text>
+<rect x="732.0" y="718" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="756.0" y="756" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">Is it a backend or a database?</text>
+<text x="756.0" y="784" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">No. It has no data and no login.</text>
+<rect x="72.0" y="856" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="96.0" y="894" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">What do we need to run it?</text>
+<text x="96.0" y="922" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">A repository, a static host and the :root tokens file. Optional: a Figma</text>
+<text x="96.0" y="943.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">library and a docs page.</text>
+<rect x="732.0" y="856" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="756.0" y="894" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">How does it save money?</text>
+<text x="756.0" y="922" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">One change to a token updates every page. New pages start from ready</text>
+<text x="756.0" y="943.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">parts. Fewer design reviews and fewer bugs.</text>
+<rect x="72.0" y="994" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="96.0" y="1032" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">How does it help the brand?</text>
+<text x="96.0" y="1060" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">One red accent, one warm palette, one type scale and one grid on every</text>
+<text x="96.0" y="1081.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">screen.</text>
+<rect x="732.0" y="994" width="636.0" height="118" rx="16" fill="#F3E4DA"/>
+<text x="756.0" y="1032" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F1210" text-anchor="start">What comes next?</text>
+<text x="756.0" y="1060" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">Move the tokens into a shared library, add the rest of the main pages,</text>
+<text x="756.0" y="1081.75" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#6B544E" text-anchor="start">and link Figma components to the code.</text>
+<line x1="72" y1="1156" x2="1368" y2="1156" stroke="#E7D5C8" stroke-width="1"/>
+<text x="72" y="1184" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B544E" text-anchor="start">All values live in :root in styles.css. Change a token there and the whole site updates.</text>
+</svg>
